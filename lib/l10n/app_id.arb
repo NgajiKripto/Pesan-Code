@@ -1,0 +1,41 @@
+{
+  "@@locale": "id",
+  "appTitle": "Pesan Code",
+  "@appTitle": {
+    "description": "Judul aplikasi"
+  },
+  "startCoding": "Mulai Coding",
+  "@startCoding": {
+    "description": "Tombol untuk membuat project baru"
+  },
+  "noProjects": "Belum ada project.",
+  "@noProjects": {
+    "description": "Pesan saat daftar project kosong"
+  },
+  "limitReached": "Limit Tercapai",
+  "limitReachedMessage": "Versi gratis maksimal 3 project. Hapus project lama atau upgrade ke Pro untuk unlimited.",
+  "later": "Nanti",
+  "upgradePro": "Upgrade Pro",
+  "selectAiProvider": "Pilih AI Provider",
+  "activeReferences": "Aktifkan Referensi",
+  "noReferences": "Belum ada referensi. Buat di menu utama.",
+  "selectProjectFirst": "Pilih project terlebih dahulu",
+  "apiKeyMissing": "API Key untuk {provider} belum diatur.",
+  "@apiKeyMissing": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "onlyTextFilesSupported": "Hanya file teks yang didukung.",
+  "fileTooLarge": "Ukuran file terlalu besar. Maksimal 500KB.",
+  "explainCode": "Jelaskan kode ini",
+  "findErrors": "Cari error-nya",
+  "makeResponsive": "Buat lebih responsif",
+  "optimizePerformance": "Optimalkan performa",
+  "cleanCode": "Rapikan kode",
+  "customAction": "Custom",
+  "settings": "Pengaturan",
+  "manageReferences": "Kelola Referensi"
+}
